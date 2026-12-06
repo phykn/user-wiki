@@ -3,7 +3,7 @@ Confirmed preferences for writing, refactoring, reviewing, and testing code.
 ## Structure
 
 - Keep the main path linear and visible.
-- Divide folders and files along clear boundaries, so each one's role is evident from where it sits. Move code the main program does not use, such as one-off tools, into a separate scripts folder.
+- Move code the main program does not use, such as one-off tools, into a separate scripts folder.
 - Keep behavior, including one-use behavior, with the data, class, or lifecycle that owns it. Avoid routing unrelated concerns through shared config, metadata, or distant utilities.
 - Keep functions and methods in the order a reader encounters them during execution, with similar ones next to each other.
 - Group many functions that share state into a class, and split a long method into one method per step.
@@ -14,7 +14,6 @@ Confirmed preferences for writing, refactoring, reviewing, and testing code.
 
 - Start function names with a verb that says what the function does. Match paired names, such as `write_split_csv` and `read_split_csv`, and give a family one prefix, such as `apply_gamma` and `apply_blur`.
 - Keep local variable names short and conventional, such as `cfg`, `vol`, `idx`, and `img`. Keep descriptive names for public APIs and domain concepts.
-- Use singular and plural names consistently, such as `prob` for one value and `probs` for a collection.
 - Where the language makes them optional, write no type hints or type aliases.
 - Comment rarely: only a why the code cannot show, in one line. Write no file-top docstrings or comments that restate the code, and leave no commented-out code or placeholder TODOs. When refactoring, also delete existing comments and docstrings that restate the code; if code reads a docstring, such as `__doc__` for CLI help, move its text to that use.
 
