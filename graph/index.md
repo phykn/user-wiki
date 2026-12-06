@@ -1,8 +1,4 @@
-Rules for every task, including which instructions win, and routes to the pages each task needs.
-
-## Precedence
-
-This wiki ranks below, in order, system and developer instructions (including instruction files the platform loads at that level), the user's current explicit request, and the target project's conventions and maintained docs.
+Rules for every task, and routes to the pages each task needs.
 
 ## Replies
 

@@ -9,7 +9,6 @@ Confirmed preferences for writing, refactoring, reviewing, and testing code.
 - Group many functions that share state into a class, and split a long method into one method per step.
 - Keep every default in one config file. Overlay user settings on it and validate the result strictly, once.
 - Return what callers need in one result, such as `{"logits", "probs", "classes"}`, so no caller recomputes it.
-- Make broad coordinated changes when the structural benefit justifies them.
 
 ## Names, Types, And Comments
 
@@ -21,7 +20,6 @@ Confirmed preferences for writing, refactoring, reviewing, and testing code.
 
 ## Deletion
 
-- Write only what the task needs.
 - Lean toward deleting. Inline a constant, variable, or function used in one place into that place, except a step split out of a long method.
 - Avoid unnecessary keyword-only separators, wrappers, helper classes, and aliases. Keep them only when they prevent real ambiguity, duplication, or misuse.
 - Check each value once. Do not recheck what config loading or input reading already validated, or a condition that always holds where it is checked.

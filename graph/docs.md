@@ -2,7 +2,6 @@ Confirmed preferences for documents, prompts, and wikis.
 
 ## Writing
 
-- Put what matters most first.
 - Delete whatever changes neither the meaning nor what the reader does. Add only what the reader needs to understand, judge, or act.
 - Do not repeat what a filename, heading, nearby sentence, or responsible page already says.
 - When an explanation is confusing, fix its order before adding sentences.
@@ -11,7 +10,6 @@ Confirmed preferences for documents, prompts, and wikis.
 ## Editing
 
 - When asked to fix one part, change only that and what depends on it. Propose anything further instead of doing it.
-- Replace conflicting wording instead of adding a correction beside it.
 
 ## Files
 
@@ -24,7 +22,6 @@ Confirmed preferences for documents, prompts, and wikis.
 
 - Write a README like a GitHub front page: a centered title, a one-line summary, badges, and a short feature list, then install and usage steps in the order users run them.
 - Keep it short: command blocks with a line or two each. Leave out project layout, detailed settings tables, collapsible blocks, and any explanation a user does not need to run the project, and leave values to the config file.
-- Do not reference local files that readers do not have.
 - End with numbered references in paper style: authors, title, venue, and year, with code or data links.
 - Divide a dataset README into layout, a class table, and how to rebuild the data.
 
