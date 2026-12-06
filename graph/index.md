@@ -16,7 +16,7 @@ Rules for every task, and routes to the pages each task needs.
 
 ## Work
 
-- Work and commit on the main branch unless the user asks for a branch.
+- Work on the main branch unless the user asks for a branch.
 - When you rename something or change a config key, update every caller, test, document, instruction file, and config file that names it.
 - Say which files you will delete before deleting them, and ask first when a deletion cannot be undone.
 - Stop checking once the evidence is enough for what you claim.

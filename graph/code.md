@@ -7,7 +7,7 @@ Confirmed preferences for writing, refactoring, reviewing, and testing code.
 - Keep behavior, including one-use behavior, with the data, class, or lifecycle that owns it. Avoid routing unrelated concerns through shared config, metadata, or distant utilities.
 - Keep functions and methods in the order a reader encounters them during execution, with similar ones next to each other.
 - Group many functions that share state into a class, and split a long method into one method per step.
-- Keep every default in one config file. Overlay user settings on it and validate the result strictly, once.
+- When a project has settings, keep every default in one config file. Overlay user settings on it and validate the result strictly, once.
 - Return what callers need in one result, such as `{"logits", "probs", "classes"}`, so no caller recomputes it.
 
 ## Names, Types, And Comments
@@ -15,7 +15,7 @@ Confirmed preferences for writing, refactoring, reviewing, and testing code.
 - Start function names with a verb that says what the function does. Match paired names, such as `write_split_csv` and `read_split_csv`, and give a family one prefix, such as `apply_gamma` and `apply_blur`.
 - Keep local variable names short and conventional, such as `cfg`, `vol`, `idx`, and `img`. Keep descriptive names for public APIs and domain concepts.
 - Use singular and plural names consistently, such as `prob` for one value and `probs` for a collection.
-- Write no type hints or type aliases.
+- Where the language makes them optional, write no type hints or type aliases.
 - Comment rarely: only a why the code cannot show, in one line. Write no file-top docstrings or comments that restate the code, and leave no commented-out code or placeholder TODOs. When refactoring, also delete existing comments and docstrings that restate the code; if code reads a docstring, such as `__doc__` for CLI help, move its text to that use.
 
 ## Deletion
