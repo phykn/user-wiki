@@ -22,11 +22,5 @@ Confirmed preferences for documents, prompts, and wikis.
 
 - Write a README like a GitHub front page: a centered title, a one-line summary, badges, and a short feature list, then install and usage steps in the order users run them.
 - Keep it short: command blocks with a line or two each. Leave out project layout, detailed settings tables, collapsible blocks, and any explanation a user does not need to run the project, and leave values to the config file.
-- End with numbered references in paper style: authors, title, venue, and year, with code or data links.
+- When the project draws on papers, code, or data, end with numbered references in paper style: authors, title, venue, and year, with code or data links.
 - Divide a dataset README into layout, a class table, and how to rebuild the data.
-
-## Other Kinds
-
-- A problem summary states what exists, what is needed, and why the gap is hard to close.
-- A reusable process record stores the order of questions, the criteria for judgment, and how the next action is chosen.
-- Write a long-term goal as an operating contract with success criteria, non-goals, and signals that show progress.
