@@ -15,6 +15,7 @@ Confirmed preferences for writing, refactoring, reviewing, and testing code.
 - Start function names with a verb that says what the function does. Match paired names, such as `write_split_csv` and `read_split_csv`, and give a family one prefix, such as `apply_gamma` and `apply_blur`.
 - Keep local variable names short and conventional, such as `cfg`, `vol`, `idx`, and `img`. Keep descriptive names for public APIs and domain concepts.
 - Where the language makes them optional, write no type hints or type aliases.
+- Write all text inside code in English: comments, messages, logs, and CLI help.
 - Comment rarely: only a why the code cannot show, in one line. Write no file-top docstrings or comments that restate the code, and leave no commented-out code or placeholder TODOs. When refactoring, also delete existing comments and docstrings that restate the code; if code reads a docstring, such as `__doc__` for CLI help, move its text to that use.
 
 ## Deletion
